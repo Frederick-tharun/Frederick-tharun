@@ -7,6 +7,12 @@
   <a href="https://github.com/Frederick-tharun?tab=repositories"><kbd>&nbsp; REPOSITORIES &nbsp;</kbd></a>
 </p>
 
+## PaperPilot in action
+
+<p align="center"><a href="https://github.com/Frederick-tharun/PaperPilot/blob/main/eval/answers_detail.jsonl"><img src="https://github.com/Frederick-tharun/Frederick-tharun/raw/211365e051dda80713bd58f03783e2abacebf17e/assets/paperpilot-replay.svg" alt="PaperPilot benchmark replay: a question, a cited answer, and page 30 of the source paper" width="880" /></a></p>
+
+This replay shows a saved evaluation answer, not a live request. [View the benchmark](https://github.com/Frederick-tharun/PaperPilot/blob/main/eval/results_retrieval.md).
+
 ## About me
 
 ```yaml
@@ -33,13 +39,13 @@ I'm Frederick. I study Data Science at FAU Erlangen–Nürnberg and build AI too
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Frederick-tharun/PaperPilot">🔎 PaperPilot</a></h3>
       <p>Ask questions about research papers and get answers that point to the source page.</p>
-      <p><strong>Result:</strong> Cross-encoder re-ranking raised Recall@1 from 47% to 68% on a 19-question benchmark.</p>
+      <p><strong>Result:</strong> Reranking improved first-result recall from <strong>47% to 68%</strong> on 19 questions.</p>
       <p><code>RAG</code> <code>FastAPI</code> <code>Azure</code></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Frederick-tharun/career-rank-lab">🧭 Career Rank Lab</a></h3>
       <p>Search real employer listings by role or skills, compare ranking methods, and save a shortlist locally.</p>
-      <p><strong>Experiment:</strong> Compared BM25, embeddings, and hybrid search. Embeddings beat BM25 on the offline test; hybrid didn’t beat embeddings there.</p>
+      <p><strong>Result:</strong> Embeddings scored <strong>0.806 vs. 0.719 nDCG@5</strong> for BM25 on the offline ranking test.</p>
       <p><code>BM25</code> <code>FAISS</code> <code>SQLite</code></p>
     </td>
   </tr>
@@ -47,13 +53,13 @@ I'm Frederick. I study Data Science at FAU Erlangen–Nürnberg and build AI too
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Frederick-tharun/multilingual-product-search">🛒 Multilingual Product Search</a></h3>
       <p>Rank products for English, Spanish, and Japanese queries using the Amazon Shopping Queries dataset.</p>
-      <p><strong>Focus:</strong> Compare lexical, neural, and learning-to-rank approaches, then measure inference latency.</p>
+      <p><strong>Result:</strong> Caching product features made warm-path p95 ranking <strong>2.8× faster</strong> with unchanged scores.</p>
       <p><code>PyTorch</code> <code>LightGBM</code> <code>ONNX Runtime</code></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Frederick-tharun/medops-copilot">🩻 MedOps Copilot</a></h3>
       <p>Search 235 public FDA device records and prepare source-linked review notes. A person approves the note before it’s saved.</p>
-      <p><strong>Focus:</strong> Evidence retrieval and human review, not diagnosis or maintenance advice.</p>
+      <p><strong>Result:</strong> Semantic search ranked the right record first on <strong>7 of 8</strong> paraphrased queries, versus 1 of 8 for keyword search.</p>
       <p><code>LangGraph</code> <code>Model2Vec</code> <code>Flask</code></p>
     </td>
   </tr>
@@ -64,6 +70,12 @@ I'm Frederick. I study Data Science at FAU Erlangen–Nürnberg and build AI too
 - **[Vision Transformer experiments](https://github.com/Frederick-tharun/AOFT-PRL):** Compared parameter-efficient fine-tuning methods across 72 controlled experiments.
 - **[Master’s thesis repository](https://github.com/Frederick-tharun/Thesis):** I used parameter-aware Echo State Networks to forecast nonlinear neuronal dynamics, tuned them with Bayesian optimization, and tested generalization on held-out trajectories and across reservoir seeds.
 - **int_review():** I helped build a Claude and ElevenLabs voice interview coach in a four-person team. We placed first in the audience vote at Claude Community Build Night Nuremberg.
+
+### Thesis: forecasting simulated neuronal activity
+
+<p align="center"><a href="https://github.com/Frederick-tharun/Thesis/blob/main/Chapter1_Final_Thesis_Figures/prediction/periodic_bursting_prediction.png"><img src="https://github.com/Frederick-tharun/Thesis/blob/main/Chapter1_Final_Thesis_Figures/prediction/periodic_bursting_prediction.png?raw=true" alt="Held-out periodic-bursting traces: the reference simulation and the Echo State Network forecast" width="740" /></a></p>
+
+The chart overlays the reference simulation and the neural network’s forecast on a segment it wasn’t trained on. In this example, the model closely follows the repeating bursts. [Open the full-size figure](https://github.com/Frederick-tharun/Thesis/blob/main/Chapter1_Final_Thesis_Figures/prediction/periodic_bursting_prediction.png).
 
 ## 🛠️ Toolbox
 
