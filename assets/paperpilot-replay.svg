@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="320" viewBox="0 0 880 320" role="img" aria-labelledby="title desc">
+<title id="title">PaperPilot: from question to cited answer</title><desc id="desc">A replay of a saved evaluation result. PaperPilot answers a question about signal-to-noise ratio and cites page 30 of Recent Advances in Physical Reservoir Computing.</desc>
+<style>
+text{font-family:system-ui,-apple-system,Segoe UI,sans-serif}.mono{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:13px;font-weight:650;letter-spacing:1px}.answer{animation:answer 8s linear infinite}.source{animation:source 8s linear infinite}.scan{animation:scan 8s linear infinite;opacity:0}.fill{transform-origin:32px 307px;animation:fill 8s linear infinite}@keyframes answer{0%,24%{opacity:0;transform:translateY(4px)}30%,96%{opacity:1;transform:translateY(0)}100%{opacity:0}}@keyframes source{0%,38%{opacity:0;transform:translateY(4px)}44%,96%{opacity:1;transform:translateY(0)}100%{opacity:0}}@keyframes scan{0%,8%,28%,100%{opacity:0}12%,23%{opacity:1}}@keyframes fill{0%{transform:scaleX(0)}100%{transform:scaleX(1)}}@media(prefers-reduced-motion:reduce){.answer,.source,.fill{animation:none;opacity:1}.scan{display:none}}
+</style>
+<rect x="1" y="1" width="878" height="318" rx="19" fill="#0d1826" stroke="#334a5a" stroke-width="2"/>
+<circle cx="33" cy="30" r="5" fill="#5eead4"/><text x="48" y="35" fill="#edf8fc" font-size="20" font-weight="700">PaperPilot</text>
+<text x="846" y="34" text-anchor="end" class="mono" fill="#9ab5c7">SAVED BENCHMARK · Q012</text>
+<rect x="30" y="57" width="820" height="96" rx="12" fill="#182a3a"/>
+<text x="50" y="81" class="mono" fill="#5eead4">01 · QUESTION</text>
+<text x="50" y="111" fill="#ecf6fb" font-size="21">What signal-to-noise ratio gives low recognition error</text>
+<text x="50" y="137" fill="#ecf6fb" font-size="21">in optical packet header identification?</text>
+<text x="50" y="199" class="mono scan" fill="#9ab5c7">SEARCHING INDEXED PAPERS…</text>
+<g class="answer"><text x="50" y="182" class="mono" fill="#5eead4">02 · ANSWER</text><text x="50" y="216" fill="#edf8fc" font-size="25" font-weight="650">Above 15 dB. <tspan fill="#5eead4" font-size="16">[S1]</tspan></text></g>
+<g class="source"><rect x="30" y="238" width="820" height="51" rx="10" fill="#123630" stroke="#24564e"/><text x="50" y="269" fill="#def8f1" font-size="17">[S1] Recent Advances in Physical Reservoir Computing: A Review</text><text x="830" y="269" text-anchor="end" class="mono" fill="#5eead4">PAGE 30</text></g>
+<rect x="32" y="306" width="816" height="2" rx="1" fill="#233647"/><rect class="fill" x="32" y="306" width="816" height="2" rx="1" fill="#5eead4"/>
+</svg>
