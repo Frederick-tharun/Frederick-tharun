@@ -9,6 +9,21 @@
 
 ## About me
 
+```yaml
+whoami:
+  name: Frederick Tharun Theodore
+  based_in: Erlangen, Germany
+  focus: Applied AI, search and retrieval, data science
+  studies: M.Sc. Data Science at FAU Erlangen–Nürnberg
+  builds: [RAG apps, ranking systems, workflow automation]
+  recent_projects: [PaperPilot, Career Rank Lab, MedOps Copilot]
+  learning: [n8n, AI-assisted marketing workflows]
+  languages:
+    English: C1
+    German: A2
+    Tamil: native
+```
+
 I'm Frederick. I study Data Science at FAU Erlangen–Nürnberg and build AI tools for finding and working with information. I like projects where I can compare a new idea against a simple baseline, see where it fails, and make the result easier for someone else to use.
 
 ## Featured work
@@ -50,12 +65,43 @@ I'm Frederick. I study Data Science at FAU Erlangen–Nürnberg and build AI too
 - **[Master’s thesis repository](https://github.com/Frederick-tharun/Thesis):** Parameter-aware reservoir computing for nonlinear neuronal time series.
 - **int_review():** I helped build a Claude and ElevenLabs voice interview coach in a four-person team. We placed first in the audience vote at Claude Community Build Night Nuremberg.
 
-## Toolbox
+## 🛠️ Toolbox
 
-| Area | Tools and methods |
-| :--- | :--- |
-| Search &amp; AI | BM25, FAISS, embeddings, re-ranking, Claude API, LangGraph |
-| Data &amp; evaluation | Python, SQL, PyTorch, pandas, nDCG, Recall@k |
-| Build &amp; deploy | FastAPI, Docker, Azure Container Apps, GitHub Actions |
+<h3 align="center">Applied AI &amp; search</h3>
+<p align="center">
+  <img alt="Claude API" src="https://img.shields.io/badge/Claude_API-844B36?style=for-the-badge&amp;logo=claude&amp;logoColor=white" />
+  <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-3546A7?style=for-the-badge" />
+  <img alt="RAG" src="https://img.shields.io/badge/RAG-145D63?style=for-the-badge" />
+  <img alt="FAISS" src="https://img.shields.io/badge/FAISS-6244A4?style=for-the-badge" />
+</p>
+
+<h3 align="center">Machine learning &amp; data</h3>
+<p align="center">
+  <img alt="Python" src="https://img.shields.io/badge/Python-306998?style=for-the-badge&amp;logo=python&amp;logoColor=white" />
+  <img alt="SQL" src="https://img.shields.io/badge/SQL-285681?style=for-the-badge" />
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-AD3C28?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white" />
+  <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-9B4D05?style=for-the-badge&amp;logo=tensorflow&amp;logoColor=white" />
+  <img alt="Power BI" src="https://img.shields.io/badge/Power_BI-6E520B?style=for-the-badge" />
+</p>
+
+<h3 align="center">Build &amp; deploy</h3>
+<p align="center">
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-00706B?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" />
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-165A97?style=for-the-badge&amp;logo=docker&amp;logoColor=white" />
+  <img alt="Azure" src="https://img.shields.io/badge/Azure-12629B?style=for-the-badge" />
+  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-334F9D?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white" />
+</p>
+
+<h3 align="center">Automation</h3>
+<p align="center">
+  <img alt="Power Automate" src="https://img.shields.io/badge/Power_Automate-2E46AB?style=for-the-badge" />
+  <img alt="Copilot Studio" src="https://img.shields.io/badge/Copilot_Studio-5A3AA5?style=for-the-badge" />
+  <img alt="Google Apps Script" src="https://img.shields.io/badge/Google_Apps_Script-217045?style=for-the-badge&amp;logo=googleappsscript&amp;logoColor=white" />
+</p>
+
+<h3 align="center">Learning now</h3>
+<p align="center">
+  <img alt="n8n" src="https://img.shields.io/badge/n8n-AD325D?style=for-the-badge&amp;logo=n8n&amp;logoColor=white" />
+</p>
 
 Want to see the work beyond the repos? [Browse my portfolio](https://frederick-tharun.github.io/).
