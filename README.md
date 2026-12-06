@@ -62,7 +62,7 @@ I'm Frederick. I study Data Science at FAU Erlangen–Nürnberg and build AI too
 ## Research &amp; recognition
 
 - **[Vision Transformer experiments](https://github.com/Frederick-tharun/AOFT-PRL):** Compared parameter-efficient fine-tuning methods across 72 controlled experiments.
-- **[Master’s thesis repository](https://github.com/Frederick-tharun/Thesis):** Parameter-aware reservoir computing for nonlinear neuronal time series.
+- **[Master’s thesis repository](https://github.com/Frederick-tharun/Thesis):** I used parameter-aware Echo State Networks to forecast nonlinear neuronal dynamics, tuned them with Bayesian optimization, and tested generalization on held-out trajectories and across reservoir seeds.
 - **int_review():** I helped build a Claude and ElevenLabs voice interview coach in a four-person team. We placed first in the audience vote at Claude Community Build Night Nuremberg.
 
 ## 🛠️ Toolbox
@@ -77,11 +77,23 @@ I'm Frederick. I study Data Science at FAU Erlangen–Nürnberg and build AI too
 
 <h3 align="center">Machine learning &amp; data</h3>
 <p align="center">
+  <img alt="Machine Learning" src="https://img.shields.io/badge/Machine_Learning-334F9D?style=for-the-badge" />
+  <img alt="Neural Networks" src="https://img.shields.io/badge/Neural_Networks-674598?style=for-the-badge" />
   <img alt="Python" src="https://img.shields.io/badge/Python-306998?style=for-the-badge&amp;logo=python&amp;logoColor=white" />
   <img alt="SQL" src="https://img.shields.io/badge/SQL-285681?style=for-the-badge" />
   <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-AD3C28?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white" />
   <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-9B4D05?style=for-the-badge&amp;logo=tensorflow&amp;logoColor=white" />
   <img alt="Power BI" src="https://img.shields.io/badge/Power_BI-6E520B?style=for-the-badge" />
+</p>
+
+<h3 align="center">Thesis methods</h3>
+<p align="center">
+  <img alt="Echo State Networks" src="https://img.shields.io/badge/Echo_State_Networks-394886?style=for-the-badge" />
+  <img alt="Reservoir Computing" src="https://img.shields.io/badge/Reservoir_Computing-6A4199?style=for-the-badge" />
+  <img alt="Time-Series Forecasting" src="https://img.shields.io/badge/Time--Series_Forecasting-175A83?style=for-the-badge" />
+  <img alt="Bayesian Optimization" src="https://img.shields.io/badge/Bayesian_Optimization-145D63?style=for-the-badge" />
+  <img alt="Nonlinear Dynamics" src="https://img.shields.io/badge/Nonlinear_Dynamics-80456D?style=for-the-badge" />
+  <img alt="Slurm HPC" src="https://img.shields.io/badge/Slurm_HPC-35516E?style=for-the-badge" />
 </p>
 
 <h3 align="center">Build &amp; deploy</h3>
