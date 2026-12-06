@@ -11,7 +11,35 @@
   <circle cx="78" cy="70.5" r="4.5" fill="#80f3d9"/>
   <text x="92" y="75" fill="#dfd9ff" font-family="monospace" font-size="13" font-weight="700" letter-spacing="1.7">PROJECT PORTFOLIO</text>
   <text x="60" y="155" fill="#f8f7ff" font-family="Verdana,Arial,sans-serif" font-size="51" font-weight="700" letter-spacing="-2">Frederick Tharun Theodore</text>
-  <text x="62" y="208" fill="#d5d9fa" font-family="Verdana,Arial,sans-serif" font-size="25">Applied AI · Search &amp; Retrieval · Data Science</text>
+  <style>
+    .still { display:none }
+    .caret { animation: blink 1.15s step-end infinite }
+    @keyframes blink { 0%, 62% { opacity:1 } 63%, 100% { opacity:0 } }
+    @media (prefers-reduced-motion: reduce) { .motion { display:none } .still { display:inline } }
+  </style>
+  <g fill="#64ead7" font-family="monospace" font-size="24" font-weight="700">
+    <text class="still" x="62" y="208">Applied AI · Search &amp; Retrieval · Data Science</text>
+    <g class="motion" aria-hidden="true">
+    <g opacity="1">
+      <animate attributeName="opacity" dur="15s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.3333333;1" values="1;0;0"/>
+      <clipPath id="typing-0"><rect x="62" y="184" width="0" height="33"><animate attributeName="width" dur="15s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.0000000;0.0035484;0.0070968;0.0106452;0.0141935;0.0177419;0.0212903;0.0248387;0.0283871;0.0319355;0.0354839;0.0390323;0.0425806;0.0461290;0.0496774;0.0532258;0.0567742;0.0603226;0.0638710;0.0674194;0.0709677;0.0745161;0.0780645;0.0816129;0.0851613;0.0887097;0.0922581;0.0958065;0.0993548;0.1029032;0.1064516;0.1100000;1.0000000" values="0.00;14.45;28.90;43.35;57.80;72.25;86.70;101.15;115.60;130.05;144.50;158.95;173.40;187.85;202.30;216.75;231.20;245.65;260.10;274.55;289.00;303.45;317.90;332.35;346.80;361.25;375.70;390.15;404.60;419.05;433.50;447.95;447.95"/></rect></clipPath>
+      <text x="62" y="208" textLength="447.95" lengthAdjust="spacingAndGlyphs" clip-path="url(#typing-0)">Applied AI · Search &amp; Retrieval</text>
+      <rect x="65" y="190" width="3" height="19" rx="1" class="caret"><animate attributeName="x" dur="15s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.0000000;0.0035484;0.0070968;0.0106452;0.0141935;0.0177419;0.0212903;0.0248387;0.0283871;0.0319355;0.0354839;0.0390323;0.0425806;0.0461290;0.0496774;0.0532258;0.0567742;0.0603226;0.0638710;0.0674194;0.0709677;0.0745161;0.0780645;0.0816129;0.0851613;0.0887097;0.0922581;0.0958065;0.0993548;0.1029032;0.1064516;0.1100000;1.0000000" values="65.00;79.45;93.90;108.35;122.80;137.25;151.70;166.15;180.60;195.05;209.50;223.95;238.40;252.85;267.30;281.75;296.20;310.65;325.10;339.55;354.00;368.45;382.90;397.35;411.80;426.25;440.70;455.15;469.60;484.05;498.50;512.95;512.95"/></rect>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" dur="15s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.3333333;.6666667;1" values="0;1;0;0"/>
+      <clipPath id="typing-1"><rect x="62" y="184" width="0" height="33"><animate attributeName="width" dur="15s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.0000000;0.3333333;0.3365686;0.3398039;0.3430392;0.3462745;0.3495098;0.3527451;0.3559804;0.3592157;0.3624510;0.3656863;0.3689216;0.3721569;0.3753922;0.3786275;0.3818627;0.3850980;0.3883333;0.3915686;0.3948039;0.3980392;0.4012745;0.4045098;0.4077451;0.4109804;0.4142157;0.4174510;0.4206863;0.4239216;0.4271569;0.4303922;0.4336275;0.4368627;0.4400980;0.4433333;1.0000000" values="0.00;0.00;14.45;28.90;43.35;57.80;72.25;86.70;101.15;115.60;130.05;144.50;158.95;173.40;187.85;202.30;216.75;231.20;245.65;260.10;274.55;289.00;303.45;317.90;332.35;346.80;361.25;375.70;390.15;404.60;419.05;433.50;447.95;462.40;476.85;491.30;491.30"/></rect></clipPath>
+      <text x="62" y="208" textLength="491.30" lengthAdjust="spacingAndGlyphs" clip-path="url(#typing-1)">RAG Systems · Ranking · Automation</text>
+      <rect x="65" y="190" width="3" height="19" rx="1" class="caret"><animate attributeName="x" dur="15s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.0000000;0.3333333;0.3365686;0.3398039;0.3430392;0.3462745;0.3495098;0.3527451;0.3559804;0.3592157;0.3624510;0.3656863;0.3689216;0.3721569;0.3753922;0.3786275;0.3818627;0.3850980;0.3883333;0.3915686;0.3948039;0.3980392;0.4012745;0.4045098;0.4077451;0.4109804;0.4142157;0.4174510;0.4206863;0.4239216;0.4271569;0.4303922;0.4336275;0.4368627;0.4400980;0.4433333;1.0000000" values="65.00;65.00;79.45;93.90;108.35;122.80;137.25;151.70;166.15;180.60;195.05;209.50;223.95;238.40;252.85;267.30;281.75;296.20;310.65;325.10;339.55;354.00;368.45;382.90;397.35;411.80;426.25;440.70;455.15;469.60;484.05;498.50;512.95;527.40;541.85;556.30;556.30"/></rect>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" dur="15s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.6666667;1" values="0;1;1"/>
+      <clipPath id="typing-2"><rect x="62" y="184" width="0" height="33"><animate attributeName="width" dur="15s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.0000000;0.6666667;0.6702151;0.6737634;0.6773118;0.6808602;0.6844086;0.6879570;0.6915054;0.6950538;0.6986022;0.7021505;0.7056989;0.7092473;0.7127957;0.7163441;0.7198925;0.7234409;0.7269892;0.7305376;0.7340860;0.7376344;0.7411828;0.7447312;0.7482796;0.7518280;0.7553763;0.7589247;0.7624731;0.7660215;0.7695699;0.7731183;0.7766667;1.0000000" values="0.00;0.00;14.45;28.90;43.35;57.80;72.25;86.70;101.15;115.60;130.05;144.50;158.95;173.40;187.85;202.30;216.75;231.20;245.65;260.10;274.55;289.00;303.45;317.90;332.35;346.80;361.25;375.70;390.15;404.60;419.05;433.50;447.95;447.95"/></rect></clipPath>
+      <text x="62" y="208" textLength="447.95" lengthAdjust="spacingAndGlyphs" clip-path="url(#typing-2)">Data Science · Machine Learning</text>
+      <rect x="65" y="190" width="3" height="19" rx="1" class="caret"><animate attributeName="x" dur="15s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.0000000;0.6666667;0.6702151;0.6737634;0.6773118;0.6808602;0.6844086;0.6879570;0.6915054;0.6950538;0.6986022;0.7021505;0.7056989;0.7092473;0.7127957;0.7163441;0.7198925;0.7234409;0.7269892;0.7305376;0.7340860;0.7376344;0.7411828;0.7447312;0.7482796;0.7518280;0.7553763;0.7589247;0.7624731;0.7660215;0.7695699;0.7731183;0.7766667;1.0000000" values="65.00;65.00;79.45;93.90;108.35;122.80;137.25;151.70;166.15;180.60;195.05;209.50;223.95;238.40;252.85;267.30;281.75;296.20;310.65;325.10;339.55;354.00;368.45;382.90;397.35;411.80;426.25;440.70;455.15;469.60;484.05;498.50;512.95;512.95"/></rect>
+    </g>
+    </g>
+  </g>
   <path d="M63 249h70" stroke="#80f3d9" stroke-width="3" stroke-linecap="round"/>
   <text x="151" y="254" fill="#d6cdfc" font-family="monospace" font-size="14" letter-spacing="1.5">BUILD · MEASURE · IMPROVE</text>
   <g fill="none" stroke="url(#trace)" stroke-width="2">
