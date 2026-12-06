@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 315" width="1200" height="315" role="img" aria-labelledby="title desc">
+  <title id="title">Frederick Tharun Theodore</title><desc id="desc">Applied AI, search and retrieval, and data science</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10152c"/><stop offset="1" stop-color="#302363"/></linearGradient>
+    <linearGradient id="trace" x2="1" y2="1"><stop stop-color="#75f0d7"/><stop offset="1" stop-color="#a59bff"/></linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#b4aaff" stroke-opacity=".11"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="1198" height="313" rx="25" fill="url(#bg)" stroke="#54498c"/>
+  <path d="M760 2h414a24 24 0 0 1 24 24v263a24 24 0 0 1-24 24H693z" fill="url(#grid)"/>
+  <rect x="60" y="53" width="217" height="35" rx="17.5" fill="#292455" stroke="#514a81"/>
+  <circle cx="78" cy="70.5" r="4.5" fill="#80f3d9"/>
+  <text x="92" y="75" fill="#dfd9ff" font-family="monospace" font-size="13" font-weight="700" letter-spacing="1.7">PROJECT PORTFOLIO</text>
+  <text x="60" y="155" fill="#f8f7ff" font-family="Verdana,Arial,sans-serif" font-size="51" font-weight="700" letter-spacing="-2">Frederick Tharun Theodore</text>
+  <text x="62" y="208" fill="#d5d9fa" font-family="Verdana,Arial,sans-serif" font-size="25">Applied AI · Search &amp; Retrieval · Data Science</text>
+  <path d="M63 249h70" stroke="#80f3d9" stroke-width="3" stroke-linecap="round"/>
+  <text x="151" y="254" fill="#d6cdfc" font-family="monospace" font-size="14" letter-spacing="1.5">BUILD · MEASURE · IMPROVE</text>
+  <g fill="none" stroke="url(#trace)" stroke-width="2">
+    <path d="M920 81l77-34 97 54-74 35zM920 135l100 55 74-35M920 188l100 55 74-35" opacity=".8"/>
+    <path d="M920 81v107m100-52v107m74-142v107m-97-161v108" opacity=".35"/>
+    <circle cx="1020" cy="136" r="6" fill="#75f0d7"/><circle cx="997" cy="47" r="5" fill="#a59bff"/><circle cx="1094" cy="208" r="5" fill="#75f0d7"/>
+  </g>
+</svg>
