@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" alt="Frederick Tharun Theodore | Applied AI, Search &amp; Retrieval, Data Science" width="100%" />
+  <img src="https://github.com/Frederick-tharun/Frederick-tharun/raw/8491d3d1393753d1b65ba7d2d0c329e73de49b78/assets/profile-banner.svg" alt="Frederick Tharun Theodore | Applied AI, Search &amp; Retrieval, Data Science" width="100%" />
 </p>
 <p align="center">
-  <a href="https://frederick-tharun.github.io/">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/frederick-tharun-theodore/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://github.com/Frederick-tharun?tab=repositories">Repositories</a>
+  <a href="https://frederick-tharun.github.io/"><kbd>&nbsp; PORTFOLIO &nbsp;</kbd></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/frederick-tharun-theodore/"><kbd>&nbsp; LINKEDIN &nbsp;</kbd></a> &nbsp;·&nbsp;
+  <a href="https://github.com/Frederick-tharun?tab=repositories"><kbd>&nbsp; REPOSITORIES &nbsp;</kbd></a>
 </p>
 
 ## About me
