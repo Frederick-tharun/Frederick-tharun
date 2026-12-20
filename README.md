@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/signal-lab-room.webp" alt="Pixel-art research room at night, with a programmer at two glowing monitors, a city window, books, and a tiny teal robot." width="100%" />
+  <img src="assets/signal-lab-room-loop.gif" alt="Pixel-art research room at night, with a programmer at two glowing monitors, a city window, books, and a tiny teal robot." width="100%" />
 </p>
 
 # Hi, I’m Frederick 👋
