@@ -85,6 +85,14 @@ The chart overlays the reference simulation and the neural network’s forecast 
   <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-3546A7?style=for-the-badge" />
   <img alt="RAG" src="https://img.shields.io/badge/RAG-145D63?style=for-the-badge" />
   <img alt="FAISS" src="https://img.shields.io/badge/FAISS-6244A4?style=for-the-badge" />
+  <img alt="NLP" src="https://img.shields.io/badge/NLP-4178A3?style=for-the-badge" />
+  <img alt="spaCy" src="https://img.shields.io/badge/spaCy-127D99?style=for-the-badge&amp;logo=spacy&amp;logoColor=white" />
+  <img alt="Transformers" src="https://img.shields.io/badge/Transformers-F9CF27?style=for-the-badge&amp;logo=huggingface&amp;logoColor=black" />
+  <img alt="LLMs" src="https://img.shields.io/badge/LLMs-54339B?style=for-the-badge" />
+  <img alt="OpenAI" src="https://img.shields.io/badge/OpenAI-423187?style=for-the-badge&amp;logo=openai&amp;logoColor=white" />
+  <img alt="Anthropic" src="https://img.shields.io/badge/Anthropic-282828?style=for-the-badge&amp;logo=anthropic&amp;logoColor=white" />
+  <img alt="LangChain" src="https://img.shields.io/badge/LangChain-215456?style=for-the-badge&amp;logo=langchain&amp;logoColor=white" />
+  <img alt="LlamaIndex" src="https://img.shields.io/badge/LlamaIndex-24252B?style=for-the-badge" />
 </p>
 
 <h3 align="center">Machine learning &amp; data</h3>
@@ -95,6 +103,8 @@ The chart overlays the reference simulation and the neural network’s forecast 
   <img alt="SQL" src="https://img.shields.io/badge/SQL-285681?style=for-the-badge" />
   <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-AD3C28?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white" />
   <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-9B4D05?style=for-the-badge&amp;logo=tensorflow&amp;logoColor=white" />
+  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-B85E08?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=white" />
+  <img alt="Keras" src="https://img.shields.io/badge/Keras-B80810?style=for-the-badge&amp;logo=keras&amp;logoColor=white" />
 </p>
 
 <h3 align="center">Business intelligence &amp; dashboards</h3>
