@@ -1,36 +1,16 @@
 <p align="center">
-  <img src="https://github.com/Frederick-tharun/Frederick-tharun/raw/8491d3d1393753d1b65ba7d2d0c329e73de49b78/assets/profile-banner.svg" alt="Frederick Tharun Theodore | Applied AI, Search &amp; Retrieval, Data Science" width="100%" />
+  <img src="https://github.com/Frederick-tharun/Frederick-tharun/raw/f9892a20583c0689fb47e18872d957c76370bed4/assets/signal-lab-banner.svg" alt="Signal Lab: Frederick Tharun Theodore, Applied AI, Search and Data Science. A pixel-art research desk with a waveform monitor." width="100%" />
 </p>
+
+# Hi, I’m Frederick 👋
+
+I study Data Science at FAU Erlangen–Nürnberg and build tools that help people find, rank, and verify information. My favorite part is testing a new idea against a simple baseline and making the result easy to check.
+
 <p align="center">
-  <a href="https://frederick-tharun.github.io/"><kbd>&nbsp; PORTFOLIO &nbsp;</kbd></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/frederick-tharun-theodore/"><kbd>&nbsp; LINKEDIN &nbsp;</kbd></a> &nbsp;·&nbsp;
-  <a href="https://github.com/Frederick-tharun?tab=repositories"><kbd>&nbsp; REPOSITORIES &nbsp;</kbd></a>
+  <a href="https://frederick-tharun.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-24557D?style=for-the-badge" /></a>
+  <a href="https://www.linkedin.com/in/frederick-tharun-theodore/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" /></a>
+  <a href="https://github.com/Frederick-tharun?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-28364B?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
 </p>
-
-## PaperPilot in action
-
-<p align="center"><a href="https://github.com/Frederick-tharun/PaperPilot/blob/main/eval/answers_detail.jsonl"><img src="https://github.com/Frederick-tharun/Frederick-tharun/raw/211365e051dda80713bd58f03783e2abacebf17e/assets/paperpilot-replay.svg" alt="PaperPilot benchmark replay: a question, a cited answer, and page 30 of the source paper" width="880" /></a></p>
-
-This replay shows a saved evaluation answer, not a live request. [View the benchmark](https://github.com/Frederick-tharun/PaperPilot/blob/main/eval/results_retrieval.md).
-
-## About me
-
-```yaml
-whoami:
-  name: Frederick Tharun Theodore
-  based_in: Erlangen, Germany
-  focus: Applied AI, search and retrieval, data science
-  studies: M.Sc. Data Science at FAU Erlangen–Nürnberg
-  builds: [RAG apps, ranking systems, workflow automation]
-  recent_projects: [PaperPilot, Career Rank Lab, MedOps Copilot]
-  learning: [n8n, AI-assisted marketing workflows]
-  languages:
-    English: C1
-    German: A2
-    Tamil: native
-```
-
-I'm Frederick. I study Data Science at FAU Erlangen–Nürnberg and build AI tools for finding and working with information. I like projects where I can compare a new idea against a simple baseline, see where it fails, and make the result easier for someone else to use.
 
 ## Featured work
 
@@ -64,6 +44,12 @@ I'm Frederick. I study Data Science at FAU Erlangen–Nürnberg and build AI too
     </td>
   </tr>
 </table>
+
+### PaperPilot in action
+
+<p align="center"><a href="https://github.com/Frederick-tharun/PaperPilot/blob/main/eval/answers_detail.jsonl"><img src="https://github.com/Frederick-tharun/Frederick-tharun/raw/211365e051dda80713bd58f03783e2abacebf17e/assets/paperpilot-replay.svg" alt="PaperPilot benchmark replay: a question, a cited answer, and page 30 of the source paper" width="880" /></a></p>
+
+This replay shows a saved evaluation answer, not a live request. [View the benchmark](https://github.com/Frederick-tharun/PaperPilot/blob/main/eval/results_retrieval.md).
 
 ## Research &amp; recognition
 
