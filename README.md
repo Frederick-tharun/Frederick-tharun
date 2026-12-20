@@ -104,7 +104,7 @@ The chart overlays the reference simulation and the neural network’s forecast 
   <img alt="Power Query" src="https://img.shields.io/badge/Power_Query-176B55?style=for-the-badge" />
   <img alt="Tableau" src="https://img.shields.io/badge/Tableau-24577A?style=for-the-badge" />
   <img alt="Excel" src="https://img.shields.io/badge/Excel-217346?style=for-the-badge" />
-  <img alt="Qlik Sense (in progress)" src="https://img.shields.io/badge/Qlik_Sense_%28In_Progress%29-496531?style=for-the-badge" />
+  <img alt="Qlik Sense" src="https://img.shields.io/badge/Qlik_Sense-496531?style=for-the-badge" />
 </p>
 
 <h3 align="center">Thesis methods</h3>
