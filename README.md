@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/Frederick-tharun/Frederick-tharun/raw/f9892a20583c0689fb47e18872d957c76370bed4/assets/signal-lab-banner.svg" alt="Signal Lab: Frederick Tharun Theodore, Applied AI, Search and Data Science. A pixel-art research desk with a waveform monitor." width="100%" />
+  <img src="assets/signal-lab-room.webp" alt="Pixel-art research room at night, with a programmer at two glowing monitors, a city window, books, and a tiny teal robot." width="100%" />
 </p>
 
 # Hi, I’m Frederick 👋
