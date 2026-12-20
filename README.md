@@ -95,7 +95,16 @@ The chart overlays the reference simulation and the neural network’s forecast 
   <img alt="SQL" src="https://img.shields.io/badge/SQL-285681?style=for-the-badge" />
   <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-AD3C28?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white" />
   <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-9B4D05?style=for-the-badge&amp;logo=tensorflow&amp;logoColor=white" />
+</p>
+
+<h3 align="center">Business intelligence &amp; dashboards</h3>
+<p align="center">
   <img alt="Power BI" src="https://img.shields.io/badge/Power_BI-6E520B?style=for-the-badge" />
+  <img alt="DAX" src="https://img.shields.io/badge/DAX-795422?style=for-the-badge" />
+  <img alt="Power Query" src="https://img.shields.io/badge/Power_Query-176B55?style=for-the-badge" />
+  <img alt="Tableau" src="https://img.shields.io/badge/Tableau-24577A?style=for-the-badge" />
+  <img alt="Excel" src="https://img.shields.io/badge/Excel-217346?style=for-the-badge" />
+  <img alt="Qlik Sense (in progress)" src="https://img.shields.io/badge/Qlik_Sense_%28In_Progress%29-496531?style=for-the-badge" />
 </p>
 
 <h3 align="center">Thesis methods</h3>
