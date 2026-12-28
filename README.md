@@ -21,12 +21,14 @@ I study Data Science at FAU Erlangen–Nürnberg and build tools that help peopl
       <p>Ask questions about research papers and get answers that point to the source page.</p>
       <p><strong>Result:</strong> Reranking improved first-result recall from <strong>47% to 68%</strong> on 19 questions.</p>
       <p><code>RAG</code> <code>FastAPI</code> <code>Azure</code></p>
+      <p><a href="https://github.com/Frederick-tharun/PaperPilot/actions/workflows/ci.yml">Offline CI tests</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Frederick-tharun/career-rank-lab">🧭 Career Rank Lab</a></h3>
-      <p>Search real employer listings by role or skills, compare ranking methods, and save a shortlist locally.</p>
-      <p><strong>Result:</strong> Embeddings scored <strong>0.806 vs. 0.719 nDCG@5</strong> for BM25 on the offline ranking test.</p>
-      <p><code>BM25</code> <code>FAISS</code> <code>SQLite</code></p>
+      <h3><a href="https://github.com/Frederick-tharun/purchase-order-exception-review">Purchase Order Exception Review</a></h3>
+      <p>Three-way matching of purchase orders, goods receipts and invoice lines; flag discrepancies for a human reviewer.</p>
+      <p><strong>Result:</strong> <strong>12/12 synthetic invoice lines</strong> matched the independent answer key for status and exception flags. Not a production accuracy estimate.</p>
+      <p><code>Python</code> <code>SQLite</code> <code>Workflow automation</code></p>
+      <p><a href="https://github.com/Frederick-tharun/purchase-order-exception-review/actions/workflows/tests.yml">Automated tests</a></p>
     </td>
   </tr>
   <tr>
